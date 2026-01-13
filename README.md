@@ -1,0 +1,1 @@
+# checking-whether-the-given-integer-is-a-multiple-of-5-59-100
